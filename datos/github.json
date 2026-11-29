@@ -1,46 +1,9 @@
 {
-  "generado": "2026-11-28T11:04:13.487Z",
+  "generado": "2026-11-29T11:04:11.354Z",
   "contribuciones": {
-    "total": 3249,
-    "privadas": 2467,
+    "total": 3292,
+    "privadas": 2485,
     "semanas": [
-      [
-        {
-          "fecha": "2025-11-23",
-          "cantidad": 0,
-          "nivel": "NONE"
-        },
-        {
-          "fecha": "2025-11-24",
-          "cantidad": 7,
-          "nivel": "FIRST_QUARTILE"
-        },
-        {
-          "fecha": "2025-11-25",
-          "cantidad": 46,
-          "nivel": "SECOND_QUARTILE"
-        },
-        {
-          "fecha": "2025-11-26",
-          "cantidad": 8,
-          "nivel": "FIRST_QUARTILE"
-        },
-        {
-          "fecha": "2025-11-27",
-          "cantidad": 9,
-          "nivel": "FIRST_QUARTILE"
-        },
-        {
-          "fecha": "2025-11-28",
-          "cantidad": 0,
-          "nivel": "NONE"
-        },
-        {
-          "fecha": "2025-11-29",
-          "cantidad": 0,
-          "nivel": "NONE"
-        }
-      ],
       [
         {
           "fecha": "2025-11-30",
@@ -1956,11 +1919,18 @@
         },
         {
           "fecha": "2026-11-27",
-          "cantidad": 64,
-          "nivel": "SECOND_QUARTILE"
+          "cantidad": 67,
+          "nivel": "THIRD_QUARTILE"
         },
         {
           "fecha": "2026-11-28",
+          "cantidad": 40,
+          "nivel": "SECOND_QUARTILE"
+        }
+      ],
+      [
+        {
+          "fecha": "2026-11-29",
           "cantidad": 0,
           "nivel": "NONE"
         }

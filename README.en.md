@@ -13,7 +13,7 @@
 
 <hr>
 
-<p align="center"><b>3+</b> years of experience &emsp;&emsp; <b>15</b> systems in production &emsp;&emsp; <b>7</b> industries served</p>
+<p align="center"><b>3+</b> years of experience &emsp;&emsp; <b>17</b> systems in production &emsp;&emsp; <b>7</b> industries served</p>
 
 ## What I do
 
@@ -58,7 +58,7 @@
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,249 contributions in the last 12 months, 2,467 in private projects, 149 active days and 19 day longest streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,292 contributions in the last 12 months, 2,485 in private projects, 146 active days and 20 day longest streak" width="100%"></picture>
 
 ## Let's talk
 

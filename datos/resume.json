@@ -967,6 +967,49 @@
         "roles": []
       },
       {
+        "id": "abitech-sso",
+        "name": "abitech-sso-laravel",
+        "description": "Paquete de código abierto para Laravel que conecta apps satélite con una central en Laravel Passport para el inicio de sesión único.",
+        "highlights": [
+          "Lo usan tres apps de un mismo ecosistema para iniciar sesión una sola vez, con cierre de sesión único por webhooks firmados."
+        ],
+        "keywords": [
+          "PHP 8.2",
+          "Laravel 12",
+          "Laravel 13",
+          "Laravel Passport",
+          "Socialite"
+        ],
+        "startDate": "2026-06",
+        "url": "https://packagist.org/packages/abitechdev/sso-laravel",
+        "type": "library",
+        "package": "abitechdev/sso-laravel",
+        "repository": "https://github.com/abitech-dev/abitech-sso-laravel",
+        "roles": []
+      },
+      {
+        "id": "abitech-openchasqui",
+        "name": "abitech-openchasqui-cli",
+        "description": "Herramienta de código abierto que genera colecciones de Postman y Bruno con pruebas de contrato desde un documento OpenAPI.",
+        "highlights": [
+          "Lo publiqué en npm como tres paquetes y lo cubren 92 pruebas automatizadas."
+        ],
+        "keywords": [
+          "TypeScript",
+          "Node.js 22",
+          "OpenAPI",
+          "Postman",
+          "Bruno",
+          "Vitest"
+        ],
+        "startDate": "2026-11",
+        "url": "https://www.npmjs.com/package/@abitechdev/openchasqui",
+        "type": "library",
+        "package": "@abitechdev/openchasqui",
+        "repository": "https://github.com/abitech-dev/abitech-openchasqui-cli",
+        "roles": []
+      },
+      {
         "id": "hostal-pacifico",
         "name": "Hostal Pacífico",
         "description": "Sitio web bilingüe de un hostal, en español e inglés, con sus habitaciones y solicitud de reservas.",
@@ -991,7 +1034,7 @@
       "version": "1.5.0",
       "figures": {
         "yearsOfExperience": 3,
-        "systemsInProduction": 15,
+        "systemsInProduction": 17,
         "sectors": 7
       }
     }
@@ -1964,6 +2007,49 @@
         "roles": []
       },
       {
+        "id": "abitech-sso",
+        "name": "abitech-sso-laravel",
+        "description": "Open-source Laravel package that connects satellite apps to a Laravel Passport hub for single sign-on.",
+        "highlights": [
+          "Three apps of the same ecosystem use it to sign in once, with single sign-out through signed webhooks."
+        ],
+        "keywords": [
+          "PHP 8.2",
+          "Laravel 12",
+          "Laravel 13",
+          "Laravel Passport",
+          "Socialite"
+        ],
+        "startDate": "2026-06",
+        "url": "https://packagist.org/packages/abitechdev/sso-laravel",
+        "type": "library",
+        "package": "abitechdev/sso-laravel",
+        "repository": "https://github.com/abitech-dev/abitech-sso-laravel",
+        "roles": []
+      },
+      {
+        "id": "abitech-openchasqui",
+        "name": "abitech-openchasqui-cli",
+        "description": "Open-source tool that generates Postman and Bruno collections with contract tests from an OpenAPI document.",
+        "highlights": [
+          "Published it on npm as three packages, covered by 92 automated tests."
+        ],
+        "keywords": [
+          "TypeScript",
+          "Node.js 22",
+          "OpenAPI",
+          "Postman",
+          "Bruno",
+          "Vitest"
+        ],
+        "startDate": "2026-11",
+        "url": "https://www.npmjs.com/package/@abitechdev/openchasqui",
+        "type": "library",
+        "package": "@abitechdev/openchasqui",
+        "repository": "https://github.com/abitech-dev/abitech-openchasqui-cli",
+        "roles": []
+      },
+      {
         "id": "hostal-pacifico",
         "name": "Hostal Pacífico",
         "description": "Bilingual website for a hostel, in Spanish and English, with its rooms and booking requests.",
@@ -1988,7 +2074,7 @@
       "version": "1.5.0",
       "figures": {
         "yearsOfExperience": 3,
-        "systemsInProduction": 15,
+        "systemsInProduction": 17,
         "sectors": 7
       }
     }
