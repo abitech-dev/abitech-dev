@@ -2,6 +2,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/banner-oscuro.svg"><img src="assets/en/banner-claro.svg" alt="Abimael Fernandez Ventura. I build web systems and take them to the cloud" width="100%"></picture>
 
+<a href="https://www.linkedin.com/in/abitechdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/boton-linkedin-oscuro.svg"><img src="assets/en/boton-linkedin-claro.svg" alt="LinkedIn" height="40"></picture></a>&nbsp;<a href="mailto:abimaelfv@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/boton-correo-oscuro.svg"><img src="assets/en/boton-correo-claro.svg" alt="Email" height="40"></picture></a>&nbsp;<a href="https://abitech.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/boton-web-oscuro.svg"><img src="assets/en/boton-web-claro.svg" alt="abitech.dev" height="40"></picture></a>
+
 <sub><b>English</b> &nbsp;|&nbsp; <a href="README.md">Español</a></sub>
 
 </div>
@@ -13,7 +15,7 @@
 
 <hr>
 
-<p align="center"><b>3+</b> years of experience &emsp;&emsp; <b>17</b> systems in production &emsp;&emsp; <b>7</b> industries served</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cifras-oscuro.svg"><img src="assets/en/cifras-claro.svg" alt="3+ years of experience, 17 systems in production, 7 industries served" width="100%"></picture>
 
 ## What I do
 
@@ -34,9 +36,11 @@
 
 ## Open source
 
-- [**abitech-payments-laravel**](https://github.com/abitech-dev/abitech-payments-laravel) &nbsp;Laravel package that integrates Stripe and Mercado Pago behind one interface
-- [**abitech-antibot-laravel**](https://github.com/abitech-dev/abitech-antibot-laravel) &nbsp;Protects Laravel forms from bots with Turnstile or reCAPTCHA
-- [**abitech-optipix-web**](https://github.com/ABItech-PERU/abitech-optipix-web) &nbsp;Custom Squoosh build that optimizes images in batches, without uploading them
+<p align="center">
+<a href="https://github.com/abitech-dev/abitech-payments-laravel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/repo-abitech-payments-laravel-oscuro.svg"><img src="assets/en/repo-abitech-payments-laravel-claro.svg" alt="abitech-dev/abitech-payments-laravel. Laravel package that integrates Stripe and Mercado Pago behind one interface" width="49%"></picture></a>
+<a href="https://github.com/abitech-dev/abitech-antibot-laravel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/repo-abitech-antibot-laravel-oscuro.svg"><img src="assets/en/repo-abitech-antibot-laravel-claro.svg" alt="abitech-dev/abitech-antibot-laravel. Protects Laravel forms from bots with Turnstile or reCAPTCHA" width="49%"></picture></a>
+<a href="https://github.com/ABItech-PERU/abitech-optipix-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/repo-abitech-optipix-web-oscuro.svg"><img src="assets/en/repo-abitech-optipix-web-claro.svg" alt="ABItech-PERU/abitech-optipix-web. Custom Squoosh build that optimizes images in batches, without uploading them" width="49%"></picture></a>
+</p>
 
 ## From the blog
 
@@ -46,22 +50,12 @@
 
 <sub><a href="https://abitech.dev/en/blog">All posts</a></sub>
 
-## Skills
+## Tech stack
 
-| Area | Tech stack |
-|:--|:--|
-| **Backend** | PHP, Laravel, C#, .NET, Python, Django |
-| **Frontend** | Vue.js, JavaScript, Inertia, Tailwind CSS, TypeScript, React |
-| **Data** | MySQL, SQL Server, PostgreSQL, Redis |
-| **Cloud and DevOps** | AWS, Terraform, Docker, GitHub Actions, Linux, NGINX |
-| **Quality and integration** | Pest, Playwright, Mercado Pago |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-oscuro.svg"><img src="assets/en/stack-claro.svg" alt="Backend PHP, Laravel, C#, .NET, Python, Django. Frontend Vue.js, JavaScript, Inertia, Tailwind CSS, TypeScript, React. Data MySQL, SQL Server, PostgreSQL, Redis. Cloud and DevOps AWS, Terraform, Docker, GitHub Actions, Linux, NGINX. Quality and integration Pest, Playwright, Mercado Pago" width="100%"></picture>
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,292 contributions in the last 12 months, 2,485 in private projects, 146 active days and 20 day longest streak" width="100%"></picture>
-
-## Let's talk
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,222 contributions in the last 12 months, 2,415 in private projects, 146 active days and 20 day longest streak" width="100%"></picture>
 
 <p align="center"><b>Have a project in mind? <a href="mailto:abimaelfv@hotmail.com">Send me a message</a></b></p>
-
-<p align="center"><a href="https://www.linkedin.com/in/abitechdev">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:abimaelfv@hotmail.com">Email</a> &nbsp;|&nbsp; <a href="https://abitech.dev">abitech.dev</a></p>
