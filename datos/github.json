@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-01T11:06:02.394Z",
+  "generado": "2026-12-02T11:06:00.566Z",
   "contribuciones": {
-    "total": 3250,
-    "privadas": 2424,
+    "total": 3317,
+    "privadas": 2441,
     "semanas": [
       [
         {
@@ -1941,6 +1941,11 @@
         },
         {
           "fecha": "2026-12-01",
+          "cantidad": 67,
+          "nivel": "THIRD_QUARTILE"
+        },
+        {
+          "fecha": "2026-12-02",
           "cantidad": 0,
           "nivel": "NONE"
         }
