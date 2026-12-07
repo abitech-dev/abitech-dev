@@ -8,14 +8,16 @@
 
 </div>
 
-<hr>
+```js
+// Full Stack Developer with Laravel, Vue, .NET and AWS
+const abimael = {
+  roles: ['Full stack developer', 'Systems engineer'],
+  basedIn: 'Huánuco, Peru',
+  stack: ['Laravel', 'Vue.js', '.NET', 'Docker', 'AWS', 'MySQL'],
+};
+```
 
-<p align="center"><b>Full Stack Developer with Laravel, Vue, .NET and AWS</b><br>Full stack developer with a degree in Systems and Computer Engineering and 3+ years in web systems and integrations for Interbank and Scotiabank. I built Tu Coach UDH, a course platform with more than 8,900 users.</p>
-<p align="center"><sub>I work at Tecnovo Perú Soluciones. More about my background on <a href="https://abitech.dev">abitech.dev</a></sub></p>
-
-<hr>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cifras-oscuro.svg"><img src="assets/en/cifras-claro.svg" alt="3+ years of experience, 17 systems in production, 7 industries served" width="100%"></picture>
+<sub>I work at Tecnovo Perú Soluciones. More about my background on <a href="https://abitech.dev">abitech.dev</a></sub>
 
 ## What I do
 
@@ -24,6 +26,10 @@
 <a href="https://arsyinnova.edu.pe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/iniciativa-arsy-innova-oscuro.svg"><img src="assets/en/iniciativa-arsy-innova-claro.svg" alt="Arsy Innova. Online courses with Arsy Academy and experts with Arsy Coworker" width="190"></picture></a>
 <a href="https://github.com/abitech-dev/la-fruteria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/iniciativa-contenedores-con-peras-y-manzanas-oscuro.svg"><img src="assets/en/iniciativa-contenedores-con-peras-y-manzanas-claro.svg" alt="Contenedores con peras y manzanas. A series to learn Docker, with its sample app" width="190"></picture></a>
 </p>
+
+## Tech stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-oscuro.svg"><img src="assets/en/stack-claro.svg" alt="Backend PHP, Laravel, C#, .NET, Python, Django. Frontend Vue.js, JavaScript, Inertia, Tailwind CSS, TypeScript, React. Data MySQL, SQL Server, PostgreSQL, Redis. Cloud and DevOps AWS, Terraform, Docker, GitHub Actions, Linux, NGINX. Quality and integration Pest, Playwright, Mercado Pago" width="100%"></picture>
 
 ## Featured projects
 
@@ -50,12 +56,8 @@
 
 <sub><a href="https://abitech.dev/en/blog">All posts</a></sub>
 
-## Tech stack
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-oscuro.svg"><img src="assets/en/stack-claro.svg" alt="Backend PHP, Laravel, C#, .NET, Python, Django. Frontend Vue.js, JavaScript, Inertia, Tailwind CSS, TypeScript, React. Data MySQL, SQL Server, PostgreSQL, Redis. Cloud and DevOps AWS, Terraform, Docker, GitHub Actions, Linux, NGINX. Quality and integration Pest, Playwright, Mercado Pago" width="100%"></picture>
-
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,535 contributions in the last 12 months, 2,553 in private projects, 148 active days and 20 day longest streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,523 contributions in the last 12 months, 2,541 in private projects, 148 active days and 20 day longest streak" width="100%"></picture>
 
 <p align="center"><b>Have a project in mind? <a href="mailto:abimaelfv@hotmail.com">Send me a message</a></b></p>
