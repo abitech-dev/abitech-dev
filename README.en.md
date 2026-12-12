@@ -58,6 +58,6 @@ const abimael = {
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,546 contributions in the last 12 months, 2,564 in private projects, 149 active days and 20 day longest streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,614 contributions in the last 12 months, 2,607 in private projects, 150 active days and 20 day longest streak" width="100%"></picture>
 
 <p align="center"><b>Have a project in mind? <a href="mailto:abimaelfv@hotmail.com">Send me a message</a></b></p>
