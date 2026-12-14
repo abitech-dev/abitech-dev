@@ -2,22 +2,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/banner-oscuro.svg"><img src="assets/es/banner-claro.svg" alt="Abimael Fernandez Ventura. Construyo sistemas web y los llevo a la nube" width="100%"></picture>
 
-<a href="https://www.linkedin.com/in/abitechdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/boton-linkedin-oscuro.svg"><img src="assets/es/boton-linkedin-claro.svg" alt="LinkedIn" height="40"></picture></a>&nbsp;<a href="mailto:abimaelfv@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/boton-correo-oscuro.svg"><img src="assets/es/boton-correo-claro.svg" alt="Correo" height="40"></picture></a>&nbsp;<a href="https://abitech.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/boton-web-oscuro.svg"><img src="assets/es/boton-web-claro.svg" alt="abitech.dev" height="40"></picture></a>
-
 <sub><b>Español</b> &nbsp;|&nbsp; <a href="README.en.md">English</a></sub>
 
 </div>
 
-```js
-// Desarrollador full stack con Laravel, Vue, .NET y AWS
-const abimael = {
-  roles: ['Desarrollador full stack', 'Ingeniero de sistemas'],
-  base: 'Huánuco, Perú',
-  stack: ['Laravel', 'Vue.js', '.NET', 'Docker', 'AWS', 'MySQL'],
-};
-```
+<hr>
 
-<sub>Trabajo en Tecnovo Perú Soluciones. Más sobre mi trayectoria en <a href="https://abitech.dev">abitech.dev</a></sub>
+<p align="center"><b>Desarrollador full stack con Laravel, Vue, .NET y AWS</b><br>Desarrollador full stack titulado en Ingeniería de Sistemas e Informática, con más de 3 años en sistemas web e integraciones para Interbank y Scotiabank. Desarrollé Tu Coach UDH, una plataforma de cursos con más de 8900 usuarios.</p>
+<p align="center"><sub>Trabajo en Tecnovo Perú Soluciones. Más sobre mi trayectoria en <a href="https://abitech.dev">abitech.dev</a></sub></p>
+
+<hr>
+
+<p align="center"><b>3+</b> años de experiencia &emsp;&emsp; <b>17</b> sistemas en producción &emsp;&emsp; <b>7</b> sectores atendidos</p>
 
 ## Lo que hago
 
@@ -26,10 +22,6 @@ const abimael = {
 <a href="https://arsyinnova.edu.pe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/iniciativa-arsy-innova-oscuro.svg"><img src="assets/es/iniciativa-arsy-innova-claro.svg" alt="Arsy Innova. Cursos en línea con Arsy Academy y especialistas con Arsy Coworker" width="190"></picture></a>
 <a href="https://github.com/abitech-dev/la-fruteria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/iniciativa-contenedores-con-peras-y-manzanas-oscuro.svg"><img src="assets/es/iniciativa-contenedores-con-peras-y-manzanas-claro.svg" alt="Contenedores con peras y manzanas. Una colección para aprender Docker, con su app de ejemplo" width="190"></picture></a>
 </p>
-
-## Tecnologías
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/stack-oscuro.svg"><img src="assets/es/stack-claro.svg" alt="Backend PHP, Laravel, C#, .NET, Python, Django. Frontend Vue.js, JavaScript, Inertia, Tailwind CSS, TypeScript, React. Datos MySQL, SQL Server, PostgreSQL, Redis. Nube y DevOps AWS, Terraform, Docker, GitHub Actions, Linux, NGINX. Calidad e integración Pest, Playwright, Mercado Pago" width="100%"></picture>
 
 ## Proyectos destacados
 
@@ -42,11 +34,9 @@ const abimael = {
 
 ## Código abierto
 
-<p align="center">
-<a href="https://github.com/abitech-dev/abitech-payments-laravel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/repo-abitech-payments-laravel-oscuro.svg"><img src="assets/es/repo-abitech-payments-laravel-claro.svg" alt="abitech-dev/abitech-payments-laravel. Paquete de Laravel que integra Stripe y Mercado Pago con una sola interfaz" width="49%"></picture></a>
-<a href="https://github.com/abitech-dev/abitech-antibot-laravel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/repo-abitech-antibot-laravel-oscuro.svg"><img src="assets/es/repo-abitech-antibot-laravel-claro.svg" alt="abitech-dev/abitech-antibot-laravel. Protege los formularios de Laravel contra bots con Turnstile o reCAPTCHA" width="49%"></picture></a>
-<a href="https://github.com/ABItech-PERU/abitech-optipix-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/repo-abitech-optipix-web-oscuro.svg"><img src="assets/es/repo-abitech-optipix-web-claro.svg" alt="ABItech-PERU/abitech-optipix-web. Versión propia de Squoosh que optimiza imágenes por lotes, sin subirlas a internet" width="49%"></picture></a>
-</p>
+- [**abitech-payments-laravel**](https://github.com/abitech-dev/abitech-payments-laravel) &nbsp;Paquete de Laravel que integra Stripe y Mercado Pago con una sola interfaz
+- [**abitech-antibot-laravel**](https://github.com/abitech-dev/abitech-antibot-laravel) &nbsp;Protege los formularios de Laravel contra bots con Turnstile o reCAPTCHA
+- [**abitech-optipix-web**](https://github.com/ABItech-PERU/abitech-optipix-web) &nbsp;Versión propia de Squoosh que optimiza imágenes por lotes, sin subirlas a internet
 
 ## Del blog
 
@@ -56,8 +46,22 @@ const abimael = {
 
 <sub><a href="https://abitech.dev/blog">Todos los artículos</a></sub>
 
+## Competencias
+
+| Área | Tecnologías |
+|:--|:--|
+| **Backend** | PHP, Laravel, C#, .NET, Python, Django |
+| **Frontend** | Vue.js, JavaScript, Inertia, Tailwind CSS, TypeScript, React |
+| **Datos** | MySQL, SQL Server, PostgreSQL, Redis |
+| **Nube y DevOps** | AWS, Terraform, Docker, GitHub Actions, Linux, NGINX |
+| **Calidad e integración** | Pest, Playwright, Mercado Pago |
+
 ## Actividad en GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/actividad-oscuro.svg"><img src="assets/es/actividad-claro.svg" alt="Actividad en GitHub. 3,684 contribuciones en los últimos 12 meses, 2,638 en proyectos privados, 150 días con actividad y 20 días de racha máxima" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/actividad-oscuro.svg"><img src="assets/es/actividad-claro.svg" alt="Actividad en GitHub. 3,682 contribuciones en los últimos 12 meses, 2,636 en proyectos privados, 150 días con actividad y 20 días de racha máxima" width="100%"></picture>
+
+## Hablemos
 
 <p align="center"><b>¿Tienes un proyecto en mente? <a href="mailto:abimaelfv@hotmail.com">Escríbeme</a></b></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/abitechdev">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:abimaelfv@hotmail.com">Correo</a> &nbsp;|&nbsp; <a href="https://abitech.dev">abitech.dev</a></p>
