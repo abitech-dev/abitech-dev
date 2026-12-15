@@ -58,7 +58,7 @@
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,682 contributions in the last 12 months, 2,636 in private projects, 150 active days and 20 day longest streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 3,779 contributions in the last 12 months, 2,688 in private projects, 151 active days and 20 day longest streak" width="100%"></picture>
 
 ## Let's talk
 
