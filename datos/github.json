@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-15T11:05:03.961Z",
+  "generado": "2026-12-16T11:04:01.949Z",
   "contribuciones": {
-    "total": 3779,
-    "privadas": 2688,
+    "total": 3901,
+    "privadas": 2770,
     "semanas": [
       [
         {
@@ -1924,7 +1924,7 @@
         },
         {
           "fecha": "2026-12-12",
-          "cantidad": 62,
+          "cantidad": 63,
           "nivel": "SECOND_QUARTILE"
         }
       ],
@@ -1936,11 +1936,16 @@
         },
         {
           "fecha": "2026-12-14",
-          "cantidad": 97,
-          "nivel": "THIRD_QUARTILE"
+          "cantidad": 108,
+          "nivel": "FOURTH_QUARTILE"
         },
         {
           "fecha": "2026-12-15",
+          "cantidad": 110,
+          "nivel": "FOURTH_QUARTILE"
+        },
+        {
+          "fecha": "2026-12-16",
           "cantidad": 0,
           "nivel": "NONE"
         }
