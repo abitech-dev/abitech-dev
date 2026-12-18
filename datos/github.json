@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-17T11:03:30.241Z",
+  "generado": "2026-12-18T11:03:40.779Z",
   "contribuciones": {
-    "total": 4054,
-    "privadas": 2872,
+    "total": 4280,
+    "privadas": 3020,
     "semanas": [
       [
         {
@@ -297,7 +297,7 @@
         {
           "fecha": "2026-02-07",
           "cantidad": 40,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1481,7 +1481,7 @@
         {
           "fecha": "2026-09-19",
           "cantidad": 40,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1577,7 +1577,7 @@
         {
           "fecha": "2026-10-07",
           "cantidad": 82,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-10-08",
@@ -1592,7 +1592,7 @@
         {
           "fecha": "2026-10-10",
           "cantidad": 81,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         }
       ],
       [
@@ -1614,12 +1614,12 @@
         {
           "fecha": "2026-10-14",
           "cantidad": 40,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         },
         {
           "fecha": "2026-10-15",
           "cantidad": 104,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-10-16",
@@ -1629,7 +1629,7 @@
         {
           "fecha": "2026-10-17",
           "cantidad": 56,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1651,12 +1651,12 @@
         {
           "fecha": "2026-10-21",
           "cantidad": 88,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-10-22",
           "cantidad": 95,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-10-23",
@@ -1666,7 +1666,7 @@
         {
           "fecha": "2026-10-24",
           "cantidad": 40,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1678,12 +1678,12 @@
         {
           "fecha": "2026-10-26",
           "cantidad": 152,
-          "nivel": "FOURTH_QUARTILE"
+          "nivel": "THIRD_QUARTILE"
         },
         {
           "fecha": "2026-10-27",
           "cantidad": 84,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-10-28",
@@ -1735,7 +1735,7 @@
         {
           "fecha": "2026-11-06",
           "cantidad": 86,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-11-07",
@@ -1767,7 +1767,7 @@
         {
           "fecha": "2026-11-12",
           "cantidad": 54,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         },
         {
           "fecha": "2026-11-13",
@@ -1777,14 +1777,14 @@
         {
           "fecha": "2026-11-14",
           "cantidad": 84,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         }
       ],
       [
         {
           "fecha": "2026-11-15",
           "cantidad": 102,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-11-16",
@@ -1814,7 +1814,7 @@
         {
           "fecha": "2026-11-21",
           "cantidad": 130,
-          "nivel": "FOURTH_QUARTILE"
+          "nivel": "THIRD_QUARTILE"
         }
       ],
       [
@@ -1841,7 +1841,7 @@
         {
           "fecha": "2026-11-26",
           "cantidad": 132,
-          "nivel": "FOURTH_QUARTILE"
+          "nivel": "THIRD_QUARTILE"
         },
         {
           "fecha": "2026-11-27",
@@ -1851,7 +1851,7 @@
         {
           "fecha": "2026-11-28",
           "cantidad": 41,
-          "nivel": "SECOND_QUARTILE"
+          "nivel": "FIRST_QUARTILE"
         }
       ],
       [
@@ -1878,12 +1878,12 @@
         {
           "fecha": "2026-12-03",
           "cantidad": 77,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-12-04",
           "cantidad": 119,
-          "nivel": "FOURTH_QUARTILE"
+          "nivel": "THIRD_QUARTILE"
         },
         {
           "fecha": "2026-12-05",
@@ -1937,20 +1937,25 @@
         {
           "fecha": "2026-12-14",
           "cantidad": 108,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-12-15",
           "cantidad": 110,
-          "nivel": "THIRD_QUARTILE"
+          "nivel": "SECOND_QUARTILE"
         },
         {
           "fecha": "2026-12-16",
           "cantidad": 153,
-          "nivel": "FOURTH_QUARTILE"
+          "nivel": "THIRD_QUARTILE"
         },
         {
           "fecha": "2026-12-17",
+          "cantidad": 226,
+          "nivel": "FOURTH_QUARTILE"
+        },
+        {
+          "fecha": "2026-12-18",
           "cantidad": 0,
           "nivel": "NONE"
         }
