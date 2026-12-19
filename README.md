@@ -58,7 +58,7 @@
 
 ## Actividad en GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/actividad-oscuro.svg"><img src="assets/es/actividad-claro.svg" alt="Actividad en GitHub. 4,280 contribuciones en los últimos 12 meses, 3,020 en proyectos privados, 154 días con actividad y 20 días de racha máxima" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/actividad-oscuro.svg"><img src="assets/es/actividad-claro.svg" alt="Actividad en GitHub. 4,373 contribuciones en los últimos 12 meses, 3,084 en proyectos privados, 155 días con actividad y 20 días de racha máxima" width="100%"></picture>
 
 ## Hablemos
 
