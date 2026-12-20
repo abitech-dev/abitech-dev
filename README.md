@@ -13,7 +13,7 @@
 
 <hr>
 
-<p align="center"><b>3+</b> años de experiencia &emsp;&emsp; <b>17</b> sistemas en producción &emsp;&emsp; <b>7</b> sectores atendidos</p>
+<p align="center"><b>3+</b> años de experiencia &emsp;&emsp; <b>13</b> sistemas en producción &emsp;&emsp; <b>7</b> sectores atendidos</p>
 
 ## Lo que hago
 
@@ -58,7 +58,7 @@
 
 ## Actividad en GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/actividad-oscuro.svg"><img src="assets/es/actividad-claro.svg" alt="Actividad en GitHub. 4,373 contribuciones en los últimos 12 meses, 3,084 en proyectos privados, 155 días con actividad y 20 días de racha máxima" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/actividad-oscuro.svg"><img src="assets/es/actividad-claro.svg" alt="Actividad en GitHub. 4,431 contribuciones en los últimos 12 meses, 3,111 en proyectos privados, 155 días con actividad y 20 días de racha máxima" width="100%"></picture>
 
 ## Hablemos
 

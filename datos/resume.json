@@ -967,6 +967,49 @@
         "roles": []
       },
       {
+        "id": "antibot-django",
+        "name": "abitech-antibot-django",
+        "description": "Paquete de código abierto para Django que valida formularios contra bots con Cloudflare Turnstile, reCAPTCHA v2 o reCAPTCHA v3 en el servidor.",
+        "highlights": [
+          "Lo probé en la integración continua desde Django 4.2 con Python 3.10 hasta Django 6.0 con Python 3.14, y lo cubren 44 pruebas automatizadas."
+        ],
+        "keywords": [
+          "Python 3.10",
+          "Django 4.2",
+          "Django 6.0",
+          "Django REST Framework",
+          "Cloudflare Turnstile",
+          "reCAPTCHA"
+        ],
+        "startDate": "2026-12",
+        "url": "https://pypi.org/project/abitechdev-antibot-django/",
+        "type": "library",
+        "package": "abitechdev-antibot-django",
+        "repository": "https://github.com/abitech-dev/abitech-antibot-django",
+        "roles": []
+      },
+      {
+        "id": "antibot-ui",
+        "name": "abitech-antibot-ui",
+        "description": "Web Component de código abierto que muestra Cloudflare Turnstile o reCAPTCHA en cualquier frontend y envía el token con el formulario.",
+        "highlights": [
+          "Lo publiqué en npm sin dependencias y lo cubren 21 pruebas que corren en un navegador real."
+        ],
+        "keywords": [
+          "TypeScript",
+          "Web Components",
+          "Cloudflare Turnstile",
+          "reCAPTCHA",
+          "Vitest"
+        ],
+        "startDate": "2026-12",
+        "url": "https://www.npmjs.com/package/@abitechdev/antibot",
+        "type": "library",
+        "package": "@abitechdev/antibot",
+        "repository": "https://github.com/abitech-dev/abitech-antibot-ui",
+        "roles": []
+      },
+      {
         "id": "abitech-sso",
         "name": "abitech-sso-laravel",
         "description": "Paquete de código abierto para Laravel que conecta apps satélite con una central en Laravel Passport para el inicio de sesión único.",
@@ -1034,7 +1077,7 @@
       "version": "1.5.0",
       "figures": {
         "yearsOfExperience": 3,
-        "systemsInProduction": 17,
+        "systemsInProduction": 13,
         "sectors": 7
       }
     }
@@ -2007,6 +2050,49 @@
         "roles": []
       },
       {
+        "id": "antibot-django",
+        "name": "abitech-antibot-django",
+        "description": "Open-source Django package that protects forms from bots with Cloudflare Turnstile, reCAPTCHA v2 or reCAPTCHA v3 on the server.",
+        "highlights": [
+          "Tested it in continuous integration from Django 4.2 on Python 3.10 to Django 6.0 on Python 3.14, covered by 44 automated tests."
+        ],
+        "keywords": [
+          "Python 3.10",
+          "Django 4.2",
+          "Django 6.0",
+          "Django REST Framework",
+          "Cloudflare Turnstile",
+          "reCAPTCHA"
+        ],
+        "startDate": "2026-12",
+        "url": "https://pypi.org/project/abitechdev-antibot-django/",
+        "type": "library",
+        "package": "abitechdev-antibot-django",
+        "repository": "https://github.com/abitech-dev/abitech-antibot-django",
+        "roles": []
+      },
+      {
+        "id": "antibot-ui",
+        "name": "abitech-antibot-ui",
+        "description": "Open-source Web Component that renders Cloudflare Turnstile or reCAPTCHA in any frontend and sends the token with the form.",
+        "highlights": [
+          "Published it on npm with no dependencies, covered by 21 tests that run in a real browser."
+        ],
+        "keywords": [
+          "TypeScript",
+          "Web Components",
+          "Cloudflare Turnstile",
+          "reCAPTCHA",
+          "Vitest"
+        ],
+        "startDate": "2026-12",
+        "url": "https://www.npmjs.com/package/@abitechdev/antibot",
+        "type": "library",
+        "package": "@abitechdev/antibot",
+        "repository": "https://github.com/abitech-dev/abitech-antibot-ui",
+        "roles": []
+      },
+      {
         "id": "abitech-sso",
         "name": "abitech-sso-laravel",
         "description": "Open-source Laravel package that connects satellite apps to a Laravel Passport hub for single sign-on.",
@@ -2074,7 +2160,7 @@
       "version": "1.5.0",
       "figures": {
         "yearsOfExperience": 3,
-        "systemsInProduction": 17,
+        "systemsInProduction": 13,
         "sectors": 7
       }
     }
