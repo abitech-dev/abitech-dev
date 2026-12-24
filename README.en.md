@@ -56,6 +56,6 @@
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 4,640 contributions in the last 12 months, 3,230 in private projects, 157 active days and 20 day longest streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/actividad-oscuro.svg"><img src="assets/en/actividad-claro.svg" alt="GitHub activity. 4,656 contributions in the last 12 months, 3,238 in private projects, 158 active days and 20 day longest streak" width="100%"></picture>
 
 <p align="center"><b>Have a project in mind? <a href="mailto:abimaelfv@hotmail.com">Send me a message</a></b></p>
