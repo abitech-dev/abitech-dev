@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T11:03:27.582Z",
+  "generado": "2027-01-01T11:03:29.491Z",
   "contribuciones": {
     "total": 4522,
     "privadas": 3104,
@@ -1951,6 +1951,11 @@
         },
         {
           "fecha": "2026-12-31",
+          "cantidad": 0,
+          "nivel": "NONE"
+        },
+        {
+          "fecha": "2027-01-01",
           "cantidad": 0,
           "nivel": "NONE"
         }
